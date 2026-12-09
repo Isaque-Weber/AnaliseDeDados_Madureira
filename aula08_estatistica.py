@@ -1,0 +1,1 @@
+#Teste mudar o valor de bins para 10 ou 30 para ver a diferença
