@@ -28,7 +28,7 @@ else:                           # 25% ou mais
     print('Média não confiável! Use a mediana como referência.')
 
 # Plotagem do gráfico: Histograma
-plt.hist(valores_array, bins=20, color='#008080', edgecolor='white')
+plt.hist(valores_array, bins=30, color='#008080', edgecolor='white', log=True)
 #Teste mudar o valor de bins para 10 ou 30 para ver a diferença
 plt.title('Distribuição dos Preços dos Pedidos')
 plt.xlabel('Preço(R$)')

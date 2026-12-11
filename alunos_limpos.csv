@@ -1,0 +1,6 @@
+﻿id,nome,data_fmt,mensalidade,curso
+101,João Silva,15/05/2000,1250.5,Sistemas de Informação
+102,Maria Oliveira,25/10/2001,1100.0,Técnico em Energias Renováveis
+103,Carlos Souza,02/12/1998,950.0,Big Data Science
+104,Ana Costa,DATA INVÁLIDA,1300.0,Engenharia de Software
+106,Lucas Ferrão,DATA INVÁLIDA,850.0,Análise de Dados

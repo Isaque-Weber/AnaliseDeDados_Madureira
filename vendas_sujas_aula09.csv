@@ -1,0 +1,11 @@
+ID_PEDIDO,CLIENTE,DATA_COMPRA,VALOR_PAGO,CATEGORIA
+1,  Ana Paula  ,10/03/2026,"R$ 1.200,00",Eletrônicos
+2,Beatriz Lima,2026-03-14,"450,50",  Acessórios 
+3,Carla Mendes,15/03/2026,320.00,Acessórios
+4,Daniela Rocha,31/04/2026,"R$ 890,00",Móveis
+5,  Ana Paula  ,10/03/2026,"R$ 1.200,00",Eletrônicos
+6,Eduarda Silva,18/03/2026,"1.050,00",Eletrônicos
+7,Fernanda Costa,,640.00,Móveis
+8,Gabriela Alves,20/03/2026,"R$ 520,00",Livros
+9,Helena Souza,22/03/2026,,Livros
+999,Teste Sistema,01/01/1900,888888.00,Teste
