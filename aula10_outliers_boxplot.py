@@ -58,11 +58,11 @@ fig, axes = plt.subplots(1, 2, figsize=(12, 5), gridspec_kw={'width_ratios': [1.
 # Gerando um espalhamento horizontal aleatório (jitter) para as bolinhas não sobreporem
 np.random.seed(42)
 jitter_normais = np.random.normal(0, 0.08, size=len(normais))
-jitter_outliers = np.random.normal(0, 0.08, size=len(outlier_sup))
+jitter_outliers = np.random.normal(0, 0.08, size=len(outliers_sup))
 
 # Plotando as bolinhas
 axes[0].scatter(jitter_normais, normais['preco'], color='#008080', alpha=0.6, s=50, label='Preços Normais')
-axes[0].scatter(jitter_outliers, outlier_sup['preco'], color='#D9534F', alpha=0.85, s=65, edgecolor='black', label='Outliers Superiores')
+axes[0].scatter(jitter_outliers, outliers_sup['preco'], color='#D9534F', alpha=0.85, s=65, edgecolor='black', label='Outliers Superiores')
 
 # Linhas de referência (Mediana e Limite Superior)
 axes[0].axhline(limite_superior, color='#D9534F', linestyle='--', linewidth=1.5, label=f'Limite Superior (R$ {limite_superior:,.2f})')
@@ -89,7 +89,7 @@ resumo = (
     f'Limite Superior: R$ {limite_superior:,.2f}\n\n'
     f'Mín / Máx: R$ {minimo:,.2f} / R$ {maximo:,.2f}\n'
     f'Amplitude: R$ {amplitude:,.2f}\n'
-    f'Outliers Superiores: {len(outlier_sup)} produtos'
+    f'Outliers Superiores: {len(outliers_sup)} produtos'
 )
 
 axes[1].text(
